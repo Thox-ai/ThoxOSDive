@@ -1,5 +1,7 @@
 # Agent Handoff: ThoxOSDive
 
+**Superseded by [ThoxDive](https://github.com/Thox-ai/ThoxDive) on 2026-12-22.** Everything in this repository through `ff39141` is merged there, with the other THOX forks of DeskDive. New work lands in ThoxDive. This repository is kept for its history.
+
 Last verified: 2026-12-22 by Odette Lark (fresh clone at b21e4e5: build, unit, wire and MCP tests, preset, session check, live smoke run 2 of 2; full suite on the merged tree)
 Policy: THOX-REPO-001 v1.0
 

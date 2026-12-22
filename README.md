@@ -1,5 +1,7 @@
 # ThoxOSDive
 
+> **Superseded by [ThoxDive](https://github.com/Thox-ai/ThoxDive) on 2026-12-22.** Everything in this repository through `ff39141` is merged there, with the other THOX forks of DeskDive. New work lands in ThoxDive. This repository is kept for its history.
+
 [![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-05A451?style=flat-square)](NOTICE.md)
 [![Last commit](https://img.shields.io/github/last-commit/Thox-ai/ThoxOSDive?style=flat-square)](https://github.com/Thox-ai/ThoxOSDive/commits/main)
 [![THOX](https://img.shields.io/badge/THOX.ai-05A451?style=flat-square)](https://thox.ai)
